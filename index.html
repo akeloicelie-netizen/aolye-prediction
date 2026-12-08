@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AOLYE PREDICTION : analyses Football et Crash, abonnements et assistance BOT AOLYE.">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>AOLYE PREDICTION — Football & Crash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil"><span class="brand-mark">A</span><span>AOLYE <b>PREDICTION</b></span></a>
+    <nav><a href="#services">Services</a><a href="#premium">Premium</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="https://wa.me/225502861739" target="_blank" rel="noopener">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">ANALYSES • INFORMATIONS • ASSISTANCE</p>
+        <h1>Jouez avec plus<br><em>de réflexion.</em></h1>
+        <p class="lead">Bienvenue chez AOLYE PREDICTION. Retrouvez nos espaces Football et Crash, découvrez les offres Premium et échangez avec BOT AOLYE.</p>
+        <div class="hero-actions">
+          <a class="button gold" href="#premium">Découvrir Premium</a>
+          <a class="button outline" href="#services">Nos services</a>
+        </div>
+        <p class="small-note">Les analyses sont informatives et ne garantissent aucun résultat.</p>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-top"><span class="dot"></span> AOLYE • CENTRE D'ANALYSE</div>
+        <div class="metric"><span>FOOTBALL</span><strong>Analyses & pronostics</strong></div>
+        <div class="metric"><span>CRASH</span><strong>Étude des données historiques</strong></div>
+        <div class="panel-foot">STYLE PREMIUM <b>NOIR & OR</b></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <p class="eyebrow">NOS DOMAINES</p><h2>Deux espaces, une plateforme.</h2>
+      <div class="cards">
+        <article class="service-card"><div class="card-icon">⚽</div><h3>Football</h3><p>Consultez des analyses de matchs et des informations pour mieux comprendre les rencontres.</p><span class="tag">ANALYSES SPORTIVES</span></article>
+        <article class="service-card"><div class="card-icon">📈</div><h3>Crash</h3><p>Explorez les données historiques disponibles et leurs statistiques. Les résultats futurs restent imprévisibles.</p><span class="tag">DONNÉES HISTORIQUES</span></article>
+        <article class="service-card"><div class="card-icon">🤖</div><h3>BOT AOLYE</h3><p>Posez vos questions sur la plateforme, les offres, l'accès et l'assistance.</p><span class="tag">ASSISTANT IA</span></article>
+      </div>
+    </section>
+
+    <section class="premium section" id="premium">
+      <div><p class="eyebrow">ACCÈS PREMIUM</p><h2>Débloquez l'expérience AOLYE.</h2><p>Accédez aux fonctionnalités Premium selon les conditions de votre abonnement.</p></div>
+      <div class="price-card"><span class="tag">ABONNEMENT HEBDOMADAIRE</span><div class="price">1 200 <small>FCFA</small></div><p>Pour 7 jours d'accès.</p><a class="button gold full" href="https://wa.me/225502861739?text=Bonjour%20AOLYE%2C%20je%20souhaite%20des%20informations%20sur%20l%27abonnement%20Premium." target="_blank" rel="noopener">Demander l'accès</a><small class="muted">Paiement marchand en cours de mise en place. Ne payez pas via un lien non confirmé par AOLYE.</small></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">RESTONS EN CONTACT</p><h2>Une question ? Parlons-en.</h2>
+      <p>Notre contact WhatsApp officiel :</p>
+      <a class="contact-number" href="https://wa.me/225502861739" target="_blank" rel="noopener">+225 05 02 86 17 39</a>
+      <a class="button outline" href="https://wa.me/225502861739" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#accueil"><span class="brand-mark">A</span><span>AOLYE <b>PREDICTION</b></span></a><p>© <span id="year"></span> AOLYE PREDICTION. Tous droits réservés.</p><p class="disclaimer">Les paris comportent des risques de pertes financières. Aucune prédiction ne garantit un gain. Jouez de manière responsable et uniquement si vous êtes majeur selon la loi applicable.</p></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Ouvrir BOT AOLYE"><span>✦</span> BOT AOLYE</button>
+  <section class="chat-window" id="chatWindow" aria-label="Chat BOT AOLYE" hidden>
+    <div class="chat-head"><div><b>🤖 BOT AOLYE</b><small>Assistant de la plateforme</small></div><button id="chatClose" aria-label="Fermer">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="bot-message">Bonjour ! Je suis BOT AOLYE. Pose-moi une question sur nos services, l'abonnement ou l'assistance.</div></div>
+    <form id="chatForm" class="chat-form"><input id="chatInput" maxlength="1000" placeholder="Écris ton message..." autocomplete="off" required><button type="submit" aria-label="Envoyer">➤</button></form>
+    <p class="chat-disclaimer">Ne partage pas de mot de passe ni de données bancaires.</p>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>

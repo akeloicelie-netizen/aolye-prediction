@@ -1,0 +1,35 @@
+AOLYE PREDICTION — GUIDE DE MISE EN LIGNE
+
+CONTENU
+- index.html : page d'accueil du site
+- style.css : design noir et or, adapté au téléphone
+- script.js : interactions et chat
+- netlify/functions/chat.js : connexion sécurisée du chat IA
+- netlify.toml : configuration Netlify
+
+1) TESTER LE SITE SUR TON ORDINATEUR
+- Décompresse le dossier.
+- Double-clique sur index.html pour voir la page.
+- Le site et l'interface du chat s'affichent. Le chat IA réel nécessite les étapes 3 et 4.
+
+2) METTRE LE SITE EN LIGNE
+- Crée un compte sur https://www.netlify.com/
+- Dans Netlify, utilise "Add new site" puis "Deploy manually" si disponible.
+- Pour les fonctions serveur, le déploiement doit se faire depuis un dépôt Git connecté ou avec Netlify CLI. Un simple glisser-déposer du dossier peut publier la page, mais ne garantit pas le fonctionnement de la fonction IA.
+- Connecte le dossier/dépôt à Netlify et déploie le site.
+
+3) CONNECTER L'IA
+- Un compte API OpenAI et une facturation API active peuvent être nécessaires. L'abonnement ChatGPT ne comprend pas automatiquement les crédits API.
+- Crée une clé API dans https://platform.openai.com/api-keys
+- Dans les paramètres du site Netlify : Site configuration / Environment variables, ajoute OPENAI_API_KEY avec ta clé secrète.
+- Ne mets JAMAIS cette clé dans index.html, script.js, ni dans un message public.
+- Tu peux aussi définir OPENAI_MODEL si tu veux utiliser un modèle API compatible disponible sur ton compte.
+- Redéploie le site après l'ajout de la variable.
+
+4) AVANT DE PARTAGER LE SITE
+- Vérifie les coordonnées et les informations commerciales.
+- N'annonce pas de paiement marchand comme actif tant que le prestataire n'a pas validé le compte et les transactions.
+- Ajoute les mentions légales, politique de confidentialité et conditions d'utilisation adaptées à ton activité.
+
+IMPORTANT
+L'adresse publique du site sera attribuée par Netlify lors du déploiement. Le nom aolye-prediction.netlify.app est seulement une idée : sa disponibilité n'est pas garantie.
